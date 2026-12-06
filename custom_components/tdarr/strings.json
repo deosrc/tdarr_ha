@@ -105,7 +105,7 @@
         },
         "switch": {
             "pause_all": {
-                "name": "Pause All"
+                "name": "Pause All Nodes"
             },
             "ignore_schedules": {
                 "name": "Ignore Schedules"

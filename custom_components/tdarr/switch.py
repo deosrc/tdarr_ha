@@ -42,7 +42,7 @@ SERVER_ENTITY_DESCRIPTIONS = {
         translation_key="pause_all",
         icon="mdi:pause-circle",
         value_fn=lambda data: data.get("globalsettings", {}).get("pauseAllNodes"),
-        update_fn=lambda server, _, state: server.async_set_global_setting("pauseAll", state),
+        update_fn=lambda server, _, state: server.async_set_global_setting("pauseAllNodes", state),
     ),
     TdarrSwitchEntityDescription[TdarrServerEntity](
         key="ignore_schedules",
